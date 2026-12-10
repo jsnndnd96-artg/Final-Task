@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+  <title id="title">مراحل التجارة الإلكترونية</title>
+  <desc id="desc">متجر إلكتروني وعربة تسوق وبطاقة دفع وصندوق توصيل متصلة بأسهم.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e9f5f5"/><stop offset="1" stop-color="#f4f7fb"/></linearGradient>
+    <linearGradient id="card" x1="0" x2="1"><stop stop-color="#123c59"/><stop offset="1" stop-color="#087e83"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0L0 6L8 3z" fill="#63aeb0"/></marker>
+  </defs>
+  <rect width="900" height="330" rx="24" fill="url(#bg)"/>
+  <path d="M180 157H330M420 157H570M660 157H780" fill="none" stroke="#63aeb0" stroke-width="5" stroke-dasharray="8 8" marker-end="url(#arrow)"/>
+  <g transform="translate(60 65)">
+    <rect x="0" y="25" width="120" height="112" rx="12" fill="#fff" stroke="#b9d7df" stroke-width="4"/>
+    <path d="M-8 31L60 0l68 31" fill="#087e83"/><rect x="45" y="83" width="31" height="54" rx="4" fill="#d9eef0"/>
+    <rect x="15" y="52" width="22" height="20" rx="3" fill="#d9eef0"/><rect x="83" y="52" width="22" height="20" rx="3" fill="#d9eef0"/>
+    <text x="60" y="177" text-anchor="middle" font-family="Tahoma,Arial" font-size="20" fill="#123c59">المتجر</text>
+  </g>
+  <g transform="translate(315 80)" fill="none" stroke="#087e83" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 10h20l15 80h78l17-56H34"/><circle cx="55" cy="112" r="8" fill="#087e83"/><circle cx="105" cy="112" r="8" fill="#087e83"/>
+    <path d="M56 49h16v18H56zM83 49h16v18H83z" fill="#d9eef0" stroke-width="5"/>
+  </g>
+  <text x="380" y="257" text-anchor="middle" font-family="Tahoma,Arial" font-size="20" fill="#123c59">اختيار المنتج</text>
+  <g transform="translate(575 94)">
+    <rect width="105" height="70" rx="12" fill="url(#card)"/><rect x="0" y="18" width="105" height="14" fill="#bbede4"/>
+    <rect x="14" y="48" width="28" height="7" rx="3" fill="#fff" opacity=".9"/><circle cx="82" cy="51" r="10" fill="#ffcf73"/>
+  </g>
+  <text x="627" y="218" text-anchor="middle" font-family="Tahoma,Arial" font-size="20" fill="#123c59">الدفع</text>
+  <g transform="translate(765 84)">
+    <path d="M10 35L59 8l50 27v64l-50 27-49-27z" fill="#ffcf73" stroke="#d99f3e" stroke-width="5"/>
+    <path d="M10 35l49 28 50-28M59 63v63" fill="none" stroke="#d99f3e" stroke-width="5"/>
+    <path d="M40 28l19-10 21 12-20 11z" fill="#fff1cc"/>
+  </g>
+  <text x="824" y="257" text-anchor="middle" font-family="Tahoma,Arial" font-size="20" fill="#123c59">التوصيل</text>
+</svg>
